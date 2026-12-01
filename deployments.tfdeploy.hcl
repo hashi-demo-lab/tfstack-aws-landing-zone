@@ -98,7 +98,7 @@ deployment "vpc-team3-pranit-dev" {
     role_arn       = store.varset.stacks_role_config.stable.vpc-team3-pranit-dev_role_arn
     identity_token = identity_token.aws_team3.jwt
   }
-  # destroy = true
+  destroy = true
 }
 
 publish_output "vpc_id_team3" {
