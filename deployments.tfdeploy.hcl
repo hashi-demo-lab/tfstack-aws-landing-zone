@@ -70,6 +70,7 @@ deployment "vpc-team2-jessica-dev" {
     role_arn       = store.varset.stacks_role_config.stable.vpc-team2-jessica-dev_role_arn
     identity_token = identity_token.aws_team2.jwt
   }
+  destroy = true
 }
 
 publish_output "vpc_id_team2" {
